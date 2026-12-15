@@ -1,0 +1,5 @@
+name: UnToldOpGuard
+version: 1.0.0
+main: net.untold.opguard.OpGuard
+author: UnTold SMP
+description: Restricts in-game /op commands to the server console.
